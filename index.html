@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TK Team Sport | Sống vì đam mê</title>
+  <meta name="description" content="TK Team Sport - Sống vì đam mê. Không gian thể thao 3D hiện đại, lan tỏa năng lượng, tinh thần đồng đội và khoảnh khắc chiến thắng." />
+  <meta name="theme-color" content="#58ff00" />
+
+  <meta property="og:title" content="TK Team Sport | Sống vì đam mê" />
+  <meta property="og:description" content="Kết nối cộng đồng thể thao bằng năng lượng, hình ảnh và tinh thần chiến thắng." />
+  <meta property="og:image" content="logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.facebook.com/tkteamthachandkhoa" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TK Team Sport | Sống vì đam mê" />
+  <meta name="twitter:description" content="Một landing page 3D neon sport dành cho TK Team Sport." />
+  <meta name="twitter:image" content="logo.png" />
+
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-label="Đang tải trải nghiệm TK Team Sport">
+    <div class="preloader__orb"></div>
+    <div class="preloader__logo-wrap">
+      <img src="logo.png" alt="Logo TK Team Sport" class="preloader__logo" />
+    </div>
+    <div class="preloader__text">TK TEAM SPORT</div>
+    <div class="preloader__bar" aria-hidden="true"><span></span></div>
+  </div>
+
+  <canvas id="webgl-canvas" class="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="mouse-aura" id="mouseAura" aria-hidden="true"></div>
+  <div class="custom-cursor" id="cursor" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#hero" class="brand" aria-label="Về đầu trang TK Team Sport">
+    <span class="brand__logo"><img src="logo.png" alt="Logo TK Team Sport" /></span>
+      <span class="brand__text">TK Team Sport</span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#about">About</a>
+      <a href="#values">Values</a>
+      <a href="#highlights">Highlights</a>
+      <a class="nav__cta magnetic-link" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Theo dõi TK Team Sport trên Facebook">Facebook</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Sport • Team • Passion</p>
+          <h1 id="hero-title">TK TEAM SPORT</h1>
+          <p class="hero__subtitle">Sống vì đam mê – Kết nối cộng đồng thể thao bằng năng lượng, hình ảnh và tinh thần chiến thắng.</p>
+          <p class="hero__description">Nơi lan tỏa tinh thần thể thao, sự bền bỉ, đồng đội và những khoảnh khắc đáng nhớ.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary magnetic-link" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Theo dõi Facebook TK Team Sport">Theo dõi Facebook</a>
+            <a class="btn btn--ghost magnetic-link" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Liên hệ TK Team Sport qua Facebook">Liên hệ ngay</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="120">
+          <div class="logo-stage tilt-card" data-tilt>
+            <div class="logo-stage__ring"></div>
+            <div class="logo-stage__panel">
+              <img src="logo.png" alt="Logo TK Team Sport - Sống vì đam mê" />
+            </div>
+            <span class="floating-label floating-label--one">ENERGY</span>
+            <span class="floating-label floating-label--two">TEAM</span>
+            <span class="floating-label floating-label--three">VICTORY</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__stats reveal" data-delay="220" aria-label="Các điểm nhấn của TK Team Sport">
+        <article class="stat-card tilt-card" data-tilt>
+          <span>01</span>
+          <strong>Energy</strong>
+          <p>Năng lượng tích cực trong từng khoảnh khắc.</p>
+        </article>
+        <article class="stat-card tilt-card" data-tilt>
+          <span>02</span>
+          <strong>Community</strong>
+          <p>Kết nối những người yêu thể thao.</p>
+        </article>
+        <article class="stat-card tilt-card" data-tilt>
+          <span>03</span>
+          <strong>Passion</strong>
+          <p>Sống hết mình với đam mê mỗi ngày.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container split-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">About the brand</p>
+          <h2 id="about-title">Về TK Team Sport</h2>
+          <p>TK Team Sport là nơi lan tỏa tinh thần thể thao, đam mê, sự bền bỉ và kết nối cộng đồng. Chúng tôi xây dựng hình ảnh năng động, chuyên nghiệp và truyền cảm hứng cho những người yêu thể thao.</p>
+          <div class="tag-cloud" aria-label="Từ khóa thương hiệu">
+            <span>Đam mê</span>
+            <span>Đồng đội</span>
+            <span>Bền bỉ</span>
+            <span>Chuyên nghiệp</span>
+          </div>
+        </div>
+        <div class="orb-card tilt-card reveal" data-tilt data-delay="160" aria-hidden="true">
+          <div class="orb-card__core"></div>
+          <div class="orb-card__ring orb-card__ring--one"></div>
+          <div class="orb-card__ring orb-card__ring--two"></div>
+          <div class="orb-card__ring orb-card__ring--three"></div>
+          <span>SPORT DNA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values" id="values" aria-labelledby="values-title">
+      <div class="container section-heading reveal">
+        <p class="eyebrow">Core values</p>
+        <h2 id="values-title">Tinh thần của chúng tôi</h2>
+        <p>Bốn giá trị tạo nên năng lượng thương hiệu TK Team Sport.</p>
+      </div>
+      <div class="container card-grid card-grid--values">
+        <article class="value-card tilt-card reveal" data-tilt>
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13.5 2.2c.4 2.9-.8 4.7-2.2 6.2-1.2 1.3-2.4 2.7-2.4 5 0 2.4 1.5 4.2 3.6 4.2 2.4 0 4-1.8 4-4.4 0-1.9-.8-3.5-2.1-5.2 3.2 1.6 5.5 4.8 5.5 8.2 0 4.2-3.3 7.2-7.9 7.2s-7.9-3-7.9-7.2c0-3.2 1.7-5.5 3.5-7.4 1.8-1.9 3.8-3.5 5.9-6.6Z"/></svg>
+          </div>
+          <h3>Đam mê</h3>
+          <p>Luôn cháy hết mình với thể thao và từng khoảnh khắc trên hành trình.</p>
+        </article>
+        <article class="value-card tilt-card reveal" data-tilt data-delay="80">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm8.5 1a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7ZM1.8 21c.6-4.5 2.9-7 6.2-7s5.6 2.5 6.2 7H1.8Zm12.1 0c-.2-1.9-.8-3.5-1.8-4.8 1-.8 2.2-1.2 3.8-1.2 3 0 5.1 2.2 5.7 6h-7.7Z"/></svg>
+          </div>
+          <h3>Đồng đội</h3>
+          <p>Kết nối những con người cùng chung tinh thần, mục tiêu và năng lượng.</p>
+        </article>
+        <article class="value-card tilt-card reveal" data-tilt data-delay="160">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 12-14h-8l0-6Z"/></svg>
+          </div>
+          <h3>Bền bỉ</h3>
+          <p>Không ngừng rèn luyện, tiến lên và vượt qua giới hạn bản thân.</p>
+        </article>
+        <article class="value-card tilt-card reveal" data-tilt data-delay="240">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.2-3.2 9.4-8 11-4.8-1.6-8-5.8-8-11V5l8-3Zm0 4.2-1.7 3.5-3.8.6 2.8 2.7-.7 3.8 3.4-1.8 3.4 1.8-.7-3.8 2.8-2.7-3.8-.6L12 6.2Z"/></svg>
+          </div>
+          <h3>Chuyên nghiệp</h3>
+          <p>Xây dựng hình ảnh chỉn chu, hiện đại và đáng tin cậy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlights" id="highlights" aria-labelledby="highlights-title">
+      <div class="container section-heading reveal">
+        <p class="eyebrow">Highlights</p>
+        <h2 id="highlights-title">Khoảnh khắc nổi bật</h2>
+        <p>Những hoạt động, hình ảnh và câu chuyện truyền cảm hứng từ TK Team Sport.</p>
+      </div>
+      <div class="container card-grid card-grid--content">
+        <a class="content-card tilt-card reveal" data-tilt href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Xem hoạt động thể thao trên Facebook">
+          <span class="play-icon">▶</span>
+          <strong>Hoạt động thể thao</strong>
+          <p>Nhịp chuyển động, năng lượng và tinh thần bứt phá.</p>
+        </a>
+        <a class="content-card tilt-card reveal" data-tilt data-delay="80" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Xem thành viên nổi bật trên Facebook">
+          <span class="play-icon">▶</span>
+          <strong>Thành viên nổi bật</strong>
+          <p>Những gương mặt truyền cảm hứng cho cộng đồng.</p>
+        </a>
+        <a class="content-card tilt-card reveal" data-tilt data-delay="160" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Xem sự kiện cộng đồng trên Facebook">
+          <span class="play-icon">▶</span>
+          <strong>Sự kiện cộng đồng</strong>
+          <p>Kết nối đội nhóm và tạo dấu ấn chuyên nghiệp.</p>
+        </a>
+        <a class="content-card tilt-card reveal" data-tilt data-delay="240" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Xem hành trình đam mê trên Facebook">
+          <span class="play-icon">▶</span>
+          <strong>Hành trình đam mê</strong>
+          <p>Câu chuyện của bền bỉ, kỷ luật và chiến thắng.</p>
+        </a>
+      </div>
+      <div class="container reveal content-cta">
+        <a class="btn btn--ghost magnetic-link" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer">Xem thêm trên Facebook</a>
+      </div>
+    </section>
+
+    <section class="section showcase" id="showcase" aria-labelledby="showcase-title">
+      <div class="container showcase__shell tilt-card reveal" data-tilt>
+        <div class="showcase__labels" aria-hidden="true">
+          <span>SPORT</span>
+          <span>PASSION</span>
+          <span>TEAM</span>
+          <span>ENERGY</span>
+          <span>COMMUNITY</span>
+        </div>
+        <div class="showcase__core">
+          <div class="showcase__cube"><span></span><span></span><span></span></div>
+          <p class="eyebrow">Interactive showcase</p>
+          <h2 id="showcase-title">Không chỉ là một page thể thao</h2>
+          <p>TK Team Sport là nơi kết nối những con người sống hết mình với đam mê, cùng tạo nên năng lượng tích cực và những khoảnh khắc đáng nhớ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta" id="facebook" aria-labelledby="final-title">
+      <div class="container final-cta__box reveal">
+        <div class="final-cta__logo tilt-card" data-tilt>
+          <img src="logo.png" alt="Logo TK Team Sport" />
+        </div>
+        <p class="eyebrow">Join the energy</p>
+        <h2 id="final-title">Cùng TK Team Sport sống trọn với đam mê</h2>
+        <p>Theo dõi page để cập nhật những khoảnh khắc thể thao, câu chuyện truyền cảm hứng và hoạt động mới nhất.</p>
+        <a class="btn btn--primary btn--xl magnetic-link" href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer" aria-label="Truy cập Facebook Page TK Team Sport">Truy cập Facebook Page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p><strong>TK Team Sport</strong> © 2026</p>
+      <p>Sống vì đam mê</p>
+      <a href="https://www.facebook.com/tkteamthachandkhoa" target="_blank" rel="noopener noreferrer">Facebook: https://www.facebook.com/tkteamthachandkhoa</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
